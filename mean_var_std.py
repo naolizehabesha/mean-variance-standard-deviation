@@ -1,3 +1,6 @@
+import pandas as pd
+import numpy as np
+
 def calculate(baa):
     if len(baa) != 9:
         raise ValueError("List must contain nine numbers.")
@@ -42,4 +45,5 @@ def calculate(baa):
        'max': max,
        'min': min,
        'sum': sum
+
     }
